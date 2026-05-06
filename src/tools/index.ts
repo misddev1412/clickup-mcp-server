@@ -7,6 +7,8 @@ import { spaceTools } from './spaces/index.js';
 import { tagTools } from './tags/index.js';
 import { timeTrackingTools } from './time-tracking/index.js';
 import { checklistTools } from './checklists/index.js';
+import { docTools } from './docs/index.js';
+import { chatTools } from './chat/index.js';
 
 export function getAllTools(disabledDomains: string[] = []): ToolDefinition[] {
   const allTools: Array<[string, ToolDefinition[]]> = [
@@ -18,6 +20,8 @@ export function getAllTools(disabledDomains: string[] = []): ToolDefinition[] {
     ['tags', tagTools],
     ['time-tracking', timeTrackingTools],
     ['checklists', checklistTools],
+    ['docs', docTools],
+    ['chat', chatTools],
   ];
   return allTools
     .filter(([domain]) => !disabledDomains.includes(domain))
