@@ -1,11 +1,19 @@
 import type { ToolDefinition } from './definition.js';
 import { taskTools } from './tasks/index.js';
 import { bulkTaskTools } from './tasks/bulk/index.js';
+import { listTools } from './lists/index.js';
+import { folderTools } from './folders/index.js';
+import { spaceTools } from './spaces/index.js';
+import { tagTools } from './tags/index.js';
 
 export function getAllTools(disabledDomains: string[] = []): ToolDefinition[] {
   const allTools: Array<[string, ToolDefinition[]]> = [
     ['tasks', taskTools],
     ['tasks-bulk', bulkTaskTools],
+    ['lists', listTools],
+    ['folders', folderTools],
+    ['spaces', spaceTools],
+    ['tags', tagTools],
   ];
   return allTools
     .filter(([domain]) => !disabledDomains.includes(domain))
