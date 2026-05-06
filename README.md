@@ -1,4 +1,4 @@
-# @misddev1412/clickup-mcp-server
+# @misddev/clickup-mcp-server
 
 A [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that exposes the ClickUp API as **65 tools** for Claude Desktop, Claude Code, and any MCP-compatible AI client.
 
@@ -22,7 +22,7 @@ Add to your `claude_desktop_config.json`:
   "mcpServers": {
     "clickup": {
       "command": "npx",
-      "args": ["-y", "@misddev1412/clickup-mcp-server"],
+      "args": ["-y", "@misddev/clickup-mcp-server"],
       "env": {
         "CLICKUP_API_KEY": "pk_your_api_key_here",
         "CLICKUP_TEAM_ID": "your_workspace_id"
@@ -35,7 +35,7 @@ Add to your `claude_desktop_config.json`:
 ### Claude Code
 
 ```bash
-claude mcp add clickup -- npx -y @misddev1412/clickup-mcp-server
+claude mcp add clickup -- npx -y @misddev/clickup-mcp-server
 ```
 
 Then set environment variables in your shell or `.env`:

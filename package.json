@@ -1,5 +1,5 @@
 {
-  "name": "@misddev1412/clickup-mcp-server",
+  "name": "@misddev/clickup-mcp-server",
   "version": "0.1.0",
   "description": "ClickUp MCP server — 65 tools for Claude Desktop and Claude Code",
   "type": "module",

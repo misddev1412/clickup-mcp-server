@@ -11,7 +11,7 @@ import type { ToolDefinition, ToolContext } from './tools/definition.js';
 
 export function createServer(tools: ToolDefinition[], ctx: ToolContext): Server {
   const server = new Server(
-    { name: '@misddev1412/clickup-mcp-server', version: '0.1.0' },
+    { name: '@misddev/clickup-mcp-server', version: '0.1.0' },
     { capabilities: { tools: {} } },
   );
 

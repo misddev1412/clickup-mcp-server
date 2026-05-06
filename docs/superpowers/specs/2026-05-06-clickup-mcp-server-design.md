@@ -3,7 +3,7 @@
 **Date:** 2026-05-06
 **Status:** Approved (pending written-spec review)
 **Owner:** thinh.nguyen@onpoint.vn
-**Package:** `@misddev1412/clickup-mcp-server`
+**Package:** `@misddev/clickup-mcp-server`
 
 ## 1. Goal
 
@@ -26,7 +26,7 @@ Non-goals:
 | Build | `tsup` | Single ESM bundle, esbuild-fast |
 | Lint | `eslint` + `@typescript-eslint` | Standard |
 | License | MIT | OSS-friendly |
-| Distribution | npm (`@misddev1412/clickup-mcp-server`) | `npx` install path for community |
+| Distribution | npm (`@misddev/clickup-mcp-server`) | `npx` install path for community |
 
 ## 3. Architecture
 
@@ -218,7 +218,7 @@ Env parsed via zod at startup; missing required vars → exit 1 with explicit me
   "mcpServers": {
     "clickup": {
       "command": "npx",
-      "args": ["-y", "@misddev1412/clickup-mcp-server"],
+      "args": ["-y", "@misddev/clickup-mcp-server"],
       "env": {
         "CLICKUP_API_KEY": "pk_xxx",
         "CLICKUP_TEAM_ID": "1234567"
