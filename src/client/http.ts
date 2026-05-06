@@ -29,6 +29,11 @@ export class ClickUpClient {
     this.fetchImpl = opts.fetchImpl ?? globalThis.fetch;
   }
 
+  /** Returns the raw API key value used for the Authorization header. */
+  get authHeader(): string {
+    return this.apiKey;
+  }
+
   async request<T>(spec: RequestSpec): Promise<T> {
     const version = spec.apiVersion ?? 'v2';
     let path = spec.path;
