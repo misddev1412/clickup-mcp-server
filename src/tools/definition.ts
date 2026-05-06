@@ -9,9 +9,11 @@ export interface ToolContext {
   logger: Logger;
 }
 
-export interface ToolDefinition<I = unknown> {
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export interface ToolDefinition<I = any> {
   name: string;
   description: string;
-  inputSchema: z.ZodType<I>;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  inputSchema: z.ZodType<I, any, any>;
   handler: (ctx: ToolContext, input: I) => Promise<unknown>;
 }
